@@ -9,8 +9,8 @@
     const SHOW_NAV = true // set to false to hide the sliding nav
 
     const links = [
-        { href: '/', title: 'accueil' },
-        { href: '/projects', title: 'projets' },
+        { href: '/', title: 'home' },
+        { href: '/projects', title: 'projects' },
         { href: '/cv', title: 'cv' },
     ]
 

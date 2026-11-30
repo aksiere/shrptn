@@ -32,7 +32,7 @@
         {
             kind: 'projects', start: '2020-11-01', end: null,
             title: 'Experiments on SvelteKit',
-            note: 'Picked Svelte over React and Vue in 2020, while its server side was still Sapper; building and growing with SvelteKit ever since',
+            note: 'Picked Svelte over React and Vue in 2020; building and growing with SvelteKit ever since',
         },
         {
             kind: 'work', start: '2020-05-25', end: '2020-12-31',
@@ -180,8 +180,8 @@
 <section class='section' aria-labelledby='profile-title' in:rise|global={{ delay: stagger(1) }}>
     <h2 id='profile-title' class='section-title'>Profile</h2>
     <div class='prose'>
-        <p>SvelteKit developer at heart. Started with JavaScript web frameworks in 2020, tried React and Vue, and chose Svelte, back when its server side was still Sapper. Since then every experiment has been written in SvelteKit, and it’s the stack I’ve grown with.</p>
-        <p>Most recently in test automation at ONLYOFFICE: new modules for the automated testing library and the tests built on them. AI is part of the daily workflow: Claude Code and Codex speed up development, testing and routine work.</p>
+        <p>SvelteKit developer at heart. Started with JavaScript web frameworks in 2020, tried React and Vue, and chose Svelte. Since then every experiment has been written in SvelteKit, and it’s the stack I’ve grown with.</p>
+        <p>At ONLYOFFICE I owned a slice of the test automation: growing the testing library module by module and covering the product with tests built on it. Claude Code and Codex are always close at hand, less like tools and more like companions: someone to think out loud with, from the first sketch of a task to the final check.</p>
     </div>
 </section>
 
