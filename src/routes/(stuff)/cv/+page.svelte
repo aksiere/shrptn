@@ -145,11 +145,11 @@
     onDestroy(() => observer?.disconnect())
 
     // One pile, the core stack first (highlighted).
-    const mainSkills = ['Svelte', 'SvelteKit', 'Test automation', 'Claude Code']
+    const mainSkills = ['Svelte', 'SvelteKit', 'Test automation']
     const otherSkills = [
         'JavaScript', 'HTML', 'CSS', 'Vue', 'Tailwind CSS', 'UnoCSS', 'SCSS',
         'Bun', 'Node.js', 'Elysia', 'Supabase', 'Pocketbase', 'PostgreSQL', 'SQLite', 'Redis', 'Prisma',
-        'Puppeteer', 'Manual testing', 'Codex',
+        'Puppeteer', 'Manual testing', 'Claude Code', 'Codex',
         'Git', 'GitHub', 'Vite', 'Figma', 'PHP', 'Telegram Bot API', 'Grammy', 'Telegraf', 'Serverless',
     ]
     const skills = [...mainSkills.map(title => ({ title, main: true })), ...otherSkills.map(title => ({ title, main: false }))]
