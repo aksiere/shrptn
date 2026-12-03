@@ -145,11 +145,11 @@
     onDestroy(() => observer?.disconnect())
 
     const skills = [
-        'Svelte', 'SvelteKit', 'Test automation',
-        'JavaScript', 'HTML', 'CSS', 'Vue', 'Tailwind CSS', 'UnoCSS', 'SCSS',
-        'Bun', 'Node.js', 'Elysia', 'Supabase', 'Pocketbase', 'PostgreSQL', 'SQLite', 'Redis', 'Prisma',
-        'Puppeteer', 'Manual testing', 'Claude Code', 'Codex',
-        'Git', 'GitHub', 'Vite', 'Figma', 'PHP', 'Telegram Bot API', 'Grammy', 'Telegraf', 'Serverless',
+        'JavaScript', 'HTML', 'CSS', 'PHP', 'Svelte', 'SvelteKit', 'Vue', 'Tailwind CSS', 'UnoCSS', 'SCSS',
+        'Node.js', 'Bun', 'Elysia', 'Serverless', 'Telegram Bot API', 'Grammy', 'Telegraf',
+        'PostgreSQL', 'SQLite', 'Redis', 'Prisma', 'Supabase', 'Pocketbase',
+        'Test automation software', 'Puppeteer', 'Manual testing',
+        'Git', 'GitHub', 'Vite', 'Figma', 'Claude Code', 'Codex',
     ]
 
     // Placeholder values (like 1/1/1 in a local .env) are ignored.
