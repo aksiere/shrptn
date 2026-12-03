@@ -144,15 +144,13 @@
     }
     onDestroy(() => observer?.disconnect())
 
-    // One pile, the core stack first (highlighted).
-    const mainSkills = ['Svelte', 'SvelteKit', 'Test automation']
-    const otherSkills = [
+    const skills = [
+        'Svelte', 'SvelteKit', 'Test automation',
         'JavaScript', 'HTML', 'CSS', 'Vue', 'Tailwind CSS', 'UnoCSS', 'SCSS',
         'Bun', 'Node.js', 'Elysia', 'Supabase', 'Pocketbase', 'PostgreSQL', 'SQLite', 'Redis', 'Prisma',
         'Puppeteer', 'Manual testing', 'Claude Code', 'Codex',
         'Git', 'GitHub', 'Vite', 'Figma', 'PHP', 'Telegram Bot API', 'Grammy', 'Telegraf', 'Serverless',
     ]
-    const skills = [...mainSkills.map(title => ({ title, main: true })), ...otherSkills.map(title => ({ title, main: false }))]
 
     // Placeholder values (like 1/1/1 in a local .env) are ignored.
     const updated = new Date(PUBLIC_LAST_UPDATED)
@@ -218,8 +216,8 @@
 <section class='section' aria-labelledby='skills-title' in:rise|global={{ delay: stagger(3) }}>
     <h2 id='skills-title' class='section-title'>Skills</h2>
     <ul class='chips'>
-        {#each skills as { title, main }, index}
-            <li class='chip' class:main in:rise|global={{ delay: stagger(3) + 60 + index * 15, duration: 450, x: 12, y: 6 }}>{title}</li>
+        {#each skills as title, index}
+            <li class='chip' in:rise|global={{ delay: stagger(3) + 60 + index * 15, duration: 450, x: 12, y: 6 }}>{title}</li>
         {/each}
     </ul>
 </section>
@@ -298,14 +296,6 @@
         transition: border-color .15s ease, color .15s ease, background-color .15s ease;
     }
     .chip:hover { border-color: var(--underline); color: var(--color); }
-    /* The core stack, in the accent colour. */
-    .chip.main {
-        border-color: rgb(97 253 239 / .45);
-        background: rgb(97 253 239 / .1);
-        color: var(--accent);
-        font-weight: 500;
-        font-variation-settings: 'ROND' 100;
-    }
     .updated { margin: var(--gap-section) 0 0; color: var(--faint); font-size: .8125rem; font-style: oblique; }
 
     @media (max-width: 480px) {
